@@ -1,0 +1,3 @@
+import inflect # 6.0.0 (pip install inflect)
+from pyglet import Figlet # 1.5.26 (pip install pyglet)
+import random
